@@ -160,7 +160,7 @@ class Agent:
         ]
         self.steps = []
         self.answer = None
-        self.stopped = None
+        self.stopped = Stop.MAX_STEPS if self.max_steps <= 0 else None
 
     def step(self) -> Step:
         if self.stopped is not None:
@@ -209,12 +209,12 @@ class Agent:
             step = Step(index, thought, action, observation, str(exc))
         self.steps.append(step)
         self.messages.append({"role": "user", "content": f"Observation: {observation}"})
+        if len(self.steps) >= self.max_steps:
+            self.stopped = Stop.MAX_STEPS
         return step
 
     def run(self, question: str) -> Run:
         self.start(question)
-        while not self.done and len(self.steps) < self.max_steps:
+        while not self.done:
             self.step()
-        if not self.done:
-            self.stopped = Stop.MAX_STEPS
         return Run(question, self.steps, self.answer, self.stopped)
