@@ -1,0 +1,9 @@
+Vespera Station Modules and Physical Layout
+Module A1 (Atrium Dome): depth 1812 meters, internal diameter 11.5 meters, volume 795 cubic meters
+Module B2 (Wet Lab): depth 1824 meters, internal diameter 8.0 meters, assigned to biology and brine sampling
+Module C3 (Turbine Hall): depth 1836 meters, internal diameter 9.2 meters, houses tidal generators and battery bank
+Module D4 (Dry Dock): depth 1840 meters, internal diameter 10.0 meters, serves as submersible launch bay
+Pressurized Transfer Tunnel A1-B2: length 18 meters, hatch diameter 1.2 meters
+Pressurized Transfer Tunnel B2-C3: length 24 meters, hatch diameter 1.2 meters
+Pressurized Transfer Tunnel C3-D4: length 15 meters, hatch diameter 1.4 meters
+Main Airlock Cycle Time: 14 minutes per dive transfer

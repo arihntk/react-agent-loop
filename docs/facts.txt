@@ -1,0 +1,10 @@
+Vespera Deep-Sea Observatory Fact Sheet
+Consortium: North Sea Marine Consortium (NSMC)
+Headquarters: Tromso, Norway
+Station Callsign: VDO-7
+Emergency Acoustic Frequency: 14.8 kHz
+Platform Coordinates: 74.12 N, 15.80 E
+Anchorage Seabed Depth: 1840 meters
+Commissioned Date: 2019-06-14
+Annual Operating Grant Cap: 2400000 EUR
+Maximum Crew Complement: 14

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import ast
+import inspect
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import Callable, Protocol
@@ -97,7 +98,12 @@ class Registry:
             if key in bound:
                 raise ToolError(f"{tool.name} got {key!r} twice")
         bound.update(action.kwargs)
-        missing = [name for name in tool.params if name not in bound]
+        sig_params = inspect.signature(tool.run).parameters
+        missing = [
+            name for name in tool.params
+            if name not in bound
+            and (name not in sig_params or sig_params[name].default is inspect.Parameter.empty)
+        ]
         if missing:
             raise ToolError(f"{tool.name} is missing {', '.join(missing)}")
         try:

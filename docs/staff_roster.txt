@@ -1,0 +1,9 @@
+Station Personnel Roster (Autumn Rotation)
+Dr. Astrid Lindholm: Chief Oceanographer, start year 2019, assigned module Wet Lab, cert code NSMC-401
+Henrik Solberg: Lead Systems Engineer, start year 2020, assigned module Turbine Hall, cert code NSMC-312
+Maren Vik: Telemetry Officer, start year 2022, assigned module Atrium Dome, cert code NSMC-208
+Tomasz Kowalski: Dive Master, start year 2019, assigned module Dry Dock, cert code NSMC-505
+Nadia Haddad: Safety Inspector, start year 2023, assigned module Atrium Dome, cert code NSMC-119
+Dr. Kenji Sato: Station Medic, start year 2021, assigned module Atrium Dome, cert code NSMC-604
+Standard Shift Length: 8 hours per shift
+Rotation Duration: 28 days onboard followed by 28 days onshore

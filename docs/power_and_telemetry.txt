@@ -1,0 +1,8 @@
+Power Generation and Telemetry Systems
+Tidal Turbine Array: 4 units, rated 35 kW each at peak flow
+Average Daily Station Load: 1680 kWh per day
+Lithium-Iron-Phosphate Battery Bank: 360 kWh usable capacity
+Diesel Backup Generator: 120 kW output, fuel reserve 4200 liters, burn rate 30 liters per hour
+Fiber-Optic Umbilical Link: 10 Gbps to Surface Buoy VDO-B1
+Surface Buoy VDO-B1: transmits satellite bursts every 15 minutes
+Acoustic Backup Modem: 1200 baud, maximum range 6500 meters

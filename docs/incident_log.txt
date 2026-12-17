@@ -1,0 +1,6 @@
+Maintenance and Incident Log (2024-2025)
+Incident INC-104 (2024-04-11): Intake valve V-19 jammed in Turbine Hall, repair cost 14500 EUR, downtime 6 hours
+Incident INC-108 (2024-09-22): Acoustic transducer fouled on Surface Buoy VDO-B1, repair cost 6200 EUR, downtime 3 hours
+Incident INC-112 (2025-01-17): Fiber-optic splice failure 420 meters from Dry Dock, repair cost 28400 EUR, downtime 14 hours
+Incident INC-115 (2025-03-05): Ballast pump seal replaced in Module D4, part ID SEAL-88B, repair cost 4900 EUR, downtime 4 hours
+Incident INC-119 (2025-05-29): Skua-2 port thruster bearing cracked, repair cost 9800 EUR, downtime 11 hours

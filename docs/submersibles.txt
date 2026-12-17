@@ -1,0 +1,5 @@
+Observatory Submersible Fleet
+Skua-2 (AUV): launched 2020, status active, max depth 2500 meters, battery capacity 48 kWh, cruise draw 6 kW, cruise speed 3.2 knots, payload limit 45 kg
+Nautilus-4 (ROV): launched 2021, status active, max depth 3200 meters, tether power 18 kW, cruise speed 2.5 knots, payload limit 120 kg
+Lamprey-7 (ROV): launched 2019, status retired, max depth 2100 meters, battery capacity 30 kWh, cruise draw 5 kW, cruise speed 2.0 knots, payload limit 60 kg
+Petrel-1 (AUV): launched 2024, status refit, max depth 4000 meters, battery capacity 72 kWh, cruise draw 8 kW, cruise speed 4.0 knots, payload limit 55 kg

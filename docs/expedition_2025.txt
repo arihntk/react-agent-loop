@@ -1,0 +1,11 @@
+2025 Brine Pool Survey Summary
+Survey Window: 2025-07-03 to 2025-07-19
+Support Vessel: RV Boreal Star
+Primary Submersible Used: Nautilus-4
+Secondary Submersible Used: Skua-2
+Target Site: Halocline Trench at 2450 meters depth
+Total Dive Hours Logged: 64 hours by Nautilus-4 and 32 hours by Skua-2
+Sediment Cores Recovered: 18 cores, average core length 1.4 meters
+Brine Sample Bottles Collected: 42 bottles
+Peak Vent Temperature Recorded: 68.5 degrees Celsius
+Measured Brine Salinity: 214 ppt
