@@ -121,7 +121,7 @@ def _parse_call(source: str) -> Action:
     try:
         args = tuple(ast.literal_eval(arg) for arg in node.args)
         kwargs = {kw.arg: ast.literal_eval(kw.value) for kw in node.keywords}
-    except ValueError as exc:
+    except (ValueError, TypeError) as exc:
         raise ValueError(f"arguments must be literals: {source!r}") from exc
     return Action(node.func.id, args, kwargs)
 
