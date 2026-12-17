@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import ast
 import inspect
+import time
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import Callable, Protocol
@@ -53,6 +54,7 @@ class Step:
     action: Action | None
     observation: str | None = None
     error: str | None = None
+    elapsed_ms: float = 0.0
 
 
 @dataclass
@@ -175,7 +177,12 @@ class Agent:
             self.stopped = Stop.MAX_STEPS
             raise RuntimeError("no steps left; check done before stepping")
 
-        index = len(self.steps)
+        t0 = time.perf_counter()
+        step = self._run_step(len(self.steps))
+        step.elapsed_ms = (time.perf_counter() - t0) * 1000.0
+        return step
+
+    def _run_step(self, index: int) -> Step:
         reply = self.model.complete(self.messages)
         self.messages.append({"role": "assistant", "content": reply})
 
