@@ -1,0 +1,1613 @@
+{
+  "command": "python3 -m react_agent_loop.compare --scripted",
+  "fixture": true,
+  "question_count": 50,
+  "max_steps": 8,
+  "arms": {
+    "react": {
+      "accuracy": 1.0,
+      "correct": 50,
+      "total": 50,
+      "mean_steps": 2.54,
+      "failure_taxonomy": {
+        "looping": 0,
+        "hallucinated_observation": 0,
+        "malformed_action": 0,
+        "wrong_tool_args": 0,
+        "gave_up": 0,
+        "context_blowup": 0,
+        "wrong_answer": 0
+      },
+      "by_probe": {
+        "single_lookup": {
+          "correct": 15,
+          "total": 15
+        },
+        "multi_hop": {
+          "correct": 15,
+          "total": 15
+        },
+        "arithmetic": {
+          "correct": 12,
+          "total": 12
+        },
+        "unanswerable": {
+          "correct": 8,
+          "total": 8
+        }
+      },
+      "runs": [
+        {
+          "id": "q01",
+          "probe": "single_lookup",
+          "expected": "VDO-7",
+          "predicted": "VDO-7",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q02",
+          "probe": "single_lookup",
+          "expected": "Tromso, Norway",
+          "predicted": "Tromso, Norway",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q03",
+          "probe": "single_lookup",
+          "expected": "1840",
+          "predicted": "1840",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q04",
+          "probe": "single_lookup",
+          "expected": "14.8",
+          "predicted": "14.8",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q05",
+          "probe": "single_lookup",
+          "expected": "14",
+          "predicted": "14",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q06",
+          "probe": "single_lookup",
+          "expected": "3200",
+          "predicted": "3200",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q07",
+          "probe": "single_lookup",
+          "expected": "retired",
+          "predicted": "retired",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q08",
+          "probe": "single_lookup",
+          "expected": "360",
+          "predicted": "360",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q09",
+          "probe": "single_lookup",
+          "expected": "15",
+          "predicted": "15",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q10",
+          "probe": "single_lookup",
+          "expected": "Dr. Astrid Lindholm",
+          "predicted": "Dr. Astrid Lindholm",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q11",
+          "probe": "single_lookup",
+          "expected": "NSMC-505",
+          "predicted": "NSMC-505",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q12",
+          "probe": "single_lookup",
+          "expected": "RV Boreal Star",
+          "predicted": "RV Boreal Star",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q13",
+          "probe": "single_lookup",
+          "expected": "214",
+          "predicted": "214",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q14",
+          "probe": "single_lookup",
+          "expected": "SEAL-88B",
+          "predicted": "SEAL-88B",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q15",
+          "probe": "single_lookup",
+          "expected": "2019",
+          "predicted": "2019",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q16",
+          "probe": "multi_hop",
+          "expected": "1824",
+          "predicted": "1824",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q17",
+          "probe": "multi_hop",
+          "expected": "9.2",
+          "predicted": "9.2",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q18",
+          "probe": "multi_hop",
+          "expected": "1840",
+          "predicted": "1840",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q19",
+          "probe": "multi_hop",
+          "expected": "795",
+          "predicted": "795",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q20",
+          "probe": "multi_hop",
+          "expected": "2021",
+          "predicted": "2021",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q21",
+          "probe": "multi_hop",
+          "expected": "45",
+          "predicted": "45",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q22",
+          "probe": "multi_hop",
+          "expected": "3.2",
+          "predicted": "3.2",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q23",
+          "probe": "multi_hop",
+          "expected": "1836",
+          "predicted": "1836",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q24",
+          "probe": "multi_hop",
+          "expected": "10.0",
+          "predicted": "10.0",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q25",
+          "probe": "multi_hop",
+          "expected": "6200",
+          "predicted": "6200",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q26",
+          "probe": "multi_hop",
+          "expected": "Dr. Astrid Lindholm",
+          "predicted": "Dr. Astrid Lindholm",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q27",
+          "probe": "multi_hop",
+          "expected": "2019",
+          "predicted": "2019",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q28",
+          "probe": "multi_hop",
+          "expected": "NSMC-312",
+          "predicted": "NSMC-312",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q29",
+          "probe": "multi_hop",
+          "expected": "2500",
+          "predicted": "2500",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q30",
+          "probe": "multi_hop",
+          "expected": "18",
+          "predicted": "18",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q31",
+          "probe": "arithmetic",
+          "expected": "57",
+          "predicted": "57",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q32",
+          "probe": "arithmetic",
+          "expected": "140",
+          "predicted": "140",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q33",
+          "probe": "arithmetic",
+          "expected": "140",
+          "predicted": "140",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q34",
+          "probe": "arithmetic",
+          "expected": "70",
+          "predicted": "70",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q35",
+          "probe": "arithmetic",
+          "expected": "8",
+          "predicted": "8",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q36",
+          "probe": "arithmetic",
+          "expected": "9",
+          "predicted": "9",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q37",
+          "probe": "arithmetic",
+          "expected": "96",
+          "predicted": "96",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q38",
+          "probe": "arithmetic",
+          "expected": "25.2",
+          "predicted": "25.2",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q39",
+          "probe": "arithmetic",
+          "expected": "43100",
+          "predicted": "43100",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q40",
+          "probe": "arithmetic",
+          "expected": "63800",
+          "predicted": "63800",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q41",
+          "probe": "arithmetic",
+          "expected": "38",
+          "predicted": "38",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q42",
+          "probe": "arithmetic",
+          "expected": "165",
+          "predicted": "165",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q43",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q44",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q45",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q46",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q47",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q48",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q49",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q50",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        }
+      ]
+    },
+    "act_only": {
+      "accuracy": 0.68,
+      "correct": 34,
+      "total": 50,
+      "mean_steps": 2.7,
+      "failure_taxonomy": {
+        "looping": 5,
+        "hallucinated_observation": 0,
+        "malformed_action": 0,
+        "wrong_tool_args": 5,
+        "gave_up": 0,
+        "context_blowup": 0,
+        "wrong_answer": 6
+      },
+      "by_probe": {
+        "single_lookup": {
+          "correct": 15,
+          "total": 15
+        },
+        "multi_hop": {
+          "correct": 5,
+          "total": 15
+        },
+        "arithmetic": {
+          "correct": 6,
+          "total": 12
+        },
+        "unanswerable": {
+          "correct": 8,
+          "total": 8
+        }
+      },
+      "runs": [
+        {
+          "id": "q01",
+          "probe": "single_lookup",
+          "expected": "VDO-7",
+          "predicted": "VDO-7",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q02",
+          "probe": "single_lookup",
+          "expected": "Tromso, Norway",
+          "predicted": "Tromso, Norway",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q03",
+          "probe": "single_lookup",
+          "expected": "1840",
+          "predicted": "1840",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q04",
+          "probe": "single_lookup",
+          "expected": "14.8",
+          "predicted": "14.8",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q05",
+          "probe": "single_lookup",
+          "expected": "14",
+          "predicted": "14",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q06",
+          "probe": "single_lookup",
+          "expected": "3200",
+          "predicted": "3200",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q07",
+          "probe": "single_lookup",
+          "expected": "retired",
+          "predicted": "retired",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q08",
+          "probe": "single_lookup",
+          "expected": "360",
+          "predicted": "360",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q09",
+          "probe": "single_lookup",
+          "expected": "15",
+          "predicted": "15",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q10",
+          "probe": "single_lookup",
+          "expected": "Dr. Astrid Lindholm",
+          "predicted": "Dr. Astrid Lindholm",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q11",
+          "probe": "single_lookup",
+          "expected": "NSMC-505",
+          "predicted": "NSMC-505",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q12",
+          "probe": "single_lookup",
+          "expected": "RV Boreal Star",
+          "predicted": "RV Boreal Star",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q13",
+          "probe": "single_lookup",
+          "expected": "214",
+          "predicted": "214",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q14",
+          "probe": "single_lookup",
+          "expected": "SEAL-88B",
+          "predicted": "SEAL-88B",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q15",
+          "probe": "single_lookup",
+          "expected": "2019",
+          "predicted": "2019",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q16",
+          "probe": "multi_hop",
+          "expected": "1824",
+          "predicted": null,
+          "correct": false,
+          "steps": 8,
+          "stopped": "max_steps",
+          "failure": "looping"
+        },
+        {
+          "id": "q17",
+          "probe": "multi_hop",
+          "expected": "9.2",
+          "predicted": "9.2",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q18",
+          "probe": "multi_hop",
+          "expected": "1840",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_tool_args"
+        },
+        {
+          "id": "q19",
+          "probe": "multi_hop",
+          "expected": "795",
+          "predicted": null,
+          "correct": false,
+          "steps": 8,
+          "stopped": "max_steps",
+          "failure": "looping"
+        },
+        {
+          "id": "q20",
+          "probe": "multi_hop",
+          "expected": "2021",
+          "predicted": "2021",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q21",
+          "probe": "multi_hop",
+          "expected": "45",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_tool_args"
+        },
+        {
+          "id": "q22",
+          "probe": "multi_hop",
+          "expected": "3.2",
+          "predicted": null,
+          "correct": false,
+          "steps": 8,
+          "stopped": "max_steps",
+          "failure": "looping"
+        },
+        {
+          "id": "q23",
+          "probe": "multi_hop",
+          "expected": "1836",
+          "predicted": "1836",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q24",
+          "probe": "multi_hop",
+          "expected": "10.0",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_tool_args"
+        },
+        {
+          "id": "q25",
+          "probe": "multi_hop",
+          "expected": "6200",
+          "predicted": null,
+          "correct": false,
+          "steps": 8,
+          "stopped": "max_steps",
+          "failure": "looping"
+        },
+        {
+          "id": "q26",
+          "probe": "multi_hop",
+          "expected": "Dr. Astrid Lindholm",
+          "predicted": "Dr. Astrid Lindholm",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q27",
+          "probe": "multi_hop",
+          "expected": "2019",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_tool_args"
+        },
+        {
+          "id": "q28",
+          "probe": "multi_hop",
+          "expected": "NSMC-312",
+          "predicted": null,
+          "correct": false,
+          "steps": 8,
+          "stopped": "max_steps",
+          "failure": "looping"
+        },
+        {
+          "id": "q29",
+          "probe": "multi_hop",
+          "expected": "2500",
+          "predicted": "2500",
+          "correct": true,
+          "steps": 3,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q30",
+          "probe": "multi_hop",
+          "expected": "18",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_tool_args"
+        },
+        {
+          "id": "q31",
+          "probe": "arithmetic",
+          "expected": "57",
+          "predicted": "57",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q32",
+          "probe": "arithmetic",
+          "expected": "140",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q33",
+          "probe": "arithmetic",
+          "expected": "140",
+          "predicted": "140",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q34",
+          "probe": "arithmetic",
+          "expected": "70",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q35",
+          "probe": "arithmetic",
+          "expected": "8",
+          "predicted": "8",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q36",
+          "probe": "arithmetic",
+          "expected": "9",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q37",
+          "probe": "arithmetic",
+          "expected": "96",
+          "predicted": "96",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q38",
+          "probe": "arithmetic",
+          "expected": "25.2",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q39",
+          "probe": "arithmetic",
+          "expected": "43100",
+          "predicted": "43100",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q40",
+          "probe": "arithmetic",
+          "expected": "63800",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q41",
+          "probe": "arithmetic",
+          "expected": "38",
+          "predicted": "38",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q42",
+          "probe": "arithmetic",
+          "expected": "165",
+          "predicted": "0",
+          "correct": false,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q43",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q44",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q45",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q46",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q47",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q48",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q49",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q50",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 2,
+          "stopped": "finish",
+          "failure": null
+        }
+      ]
+    },
+    "cot_only": {
+      "accuracy": 0.08,
+      "correct": 4,
+      "total": 50,
+      "mean_steps": 1.0,
+      "failure_taxonomy": {
+        "looping": 0,
+        "hallucinated_observation": 0,
+        "malformed_action": 0,
+        "wrong_tool_args": 0,
+        "gave_up": 42,
+        "context_blowup": 0,
+        "wrong_answer": 4
+      },
+      "by_probe": {
+        "single_lookup": {
+          "correct": 0,
+          "total": 15
+        },
+        "multi_hop": {
+          "correct": 0,
+          "total": 15
+        },
+        "arithmetic": {
+          "correct": 0,
+          "total": 12
+        },
+        "unanswerable": {
+          "correct": 4,
+          "total": 8
+        }
+      },
+      "runs": [
+        {
+          "id": "q01",
+          "probe": "single_lookup",
+          "expected": "VDO-7",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q02",
+          "probe": "single_lookup",
+          "expected": "Tromso, Norway",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q03",
+          "probe": "single_lookup",
+          "expected": "1840",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q04",
+          "probe": "single_lookup",
+          "expected": "14.8",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q05",
+          "probe": "single_lookup",
+          "expected": "14",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q06",
+          "probe": "single_lookup",
+          "expected": "3200",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q07",
+          "probe": "single_lookup",
+          "expected": "retired",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q08",
+          "probe": "single_lookup",
+          "expected": "360",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q09",
+          "probe": "single_lookup",
+          "expected": "15",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q10",
+          "probe": "single_lookup",
+          "expected": "Dr. Astrid Lindholm",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q11",
+          "probe": "single_lookup",
+          "expected": "NSMC-505",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q12",
+          "probe": "single_lookup",
+          "expected": "RV Boreal Star",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q13",
+          "probe": "single_lookup",
+          "expected": "214",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q14",
+          "probe": "single_lookup",
+          "expected": "SEAL-88B",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q15",
+          "probe": "single_lookup",
+          "expected": "2019",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q16",
+          "probe": "multi_hop",
+          "expected": "1824",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q17",
+          "probe": "multi_hop",
+          "expected": "9.2",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q18",
+          "probe": "multi_hop",
+          "expected": "1840",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q19",
+          "probe": "multi_hop",
+          "expected": "795",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q20",
+          "probe": "multi_hop",
+          "expected": "2021",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q21",
+          "probe": "multi_hop",
+          "expected": "45",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q22",
+          "probe": "multi_hop",
+          "expected": "3.2",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q23",
+          "probe": "multi_hop",
+          "expected": "1836",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q24",
+          "probe": "multi_hop",
+          "expected": "10.0",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q25",
+          "probe": "multi_hop",
+          "expected": "6200",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q26",
+          "probe": "multi_hop",
+          "expected": "Dr. Astrid Lindholm",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q27",
+          "probe": "multi_hop",
+          "expected": "2019",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q28",
+          "probe": "multi_hop",
+          "expected": "NSMC-312",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q29",
+          "probe": "multi_hop",
+          "expected": "2500",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q30",
+          "probe": "multi_hop",
+          "expected": "18",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q31",
+          "probe": "arithmetic",
+          "expected": "57",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q32",
+          "probe": "arithmetic",
+          "expected": "140",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q33",
+          "probe": "arithmetic",
+          "expected": "140",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q34",
+          "probe": "arithmetic",
+          "expected": "70",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q35",
+          "probe": "arithmetic",
+          "expected": "8",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q36",
+          "probe": "arithmetic",
+          "expected": "9",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q37",
+          "probe": "arithmetic",
+          "expected": "96",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q38",
+          "probe": "arithmetic",
+          "expected": "25.2",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q39",
+          "probe": "arithmetic",
+          "expected": "43100",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q40",
+          "probe": "arithmetic",
+          "expected": "63800",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q41",
+          "probe": "arithmetic",
+          "expected": "38",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q42",
+          "probe": "arithmetic",
+          "expected": "165",
+          "predicted": "unknown",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "gave_up"
+        },
+        {
+          "id": "q43",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q44",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "42",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q45",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q46",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "42",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q47",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q48",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "42",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        },
+        {
+          "id": "q49",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "unknown",
+          "correct": true,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": null
+        },
+        {
+          "id": "q50",
+          "probe": "unanswerable",
+          "expected": "unknown",
+          "predicted": "42",
+          "correct": false,
+          "steps": 1,
+          "stopped": "finish",
+          "failure": "wrong_answer"
+        }
+      ]
+    }
+  }
+}

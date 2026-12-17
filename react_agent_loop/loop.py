@@ -147,11 +147,19 @@ def parse_action(text: str) -> tuple[str | None, Action | None]:
 
 
 class Agent:
-    def __init__(self, model: Model, registry: Registry, max_steps: int = 8, allow_tools: bool = True):
+    def __init__(
+        self,
+        model: Model,
+        registry: Registry,
+        max_steps: int = 8,
+        allow_tools: bool = True,
+        system_prompt: str | None = None,
+    ):
         self.model = model
         self.registry = registry
         self.max_steps = max_steps
         self.allow_tools = allow_tools
+        self.system_prompt = SYSTEM_PROMPT if system_prompt is None else system_prompt
         self.messages: list[dict] = []
         self.steps: list[Step] = []
         self.answer: str | None = None
@@ -162,8 +170,13 @@ class Agent:
         return self.stopped is not None
 
     def start(self, question: str) -> None:
+        prompt = (
+            self.system_prompt.format(tools=self.registry.describe())
+            if "{tools}" in self.system_prompt
+            else self.system_prompt
+        )
         self.messages = [
-            {"role": "system", "content": SYSTEM_PROMPT.format(tools=self.registry.describe())},
+            {"role": "system", "content": prompt},
             {"role": "user", "content": f"Question: {question}"},
         ]
         self.steps = []
