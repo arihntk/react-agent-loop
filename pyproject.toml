@@ -1,0 +1,8 @@
+[project]
+name = "react-agent-loop"
+version = "0.1.0"
+description = "A ReAct loop with a trace, an offline test double, and no required API key"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["react_agent_loop"]
